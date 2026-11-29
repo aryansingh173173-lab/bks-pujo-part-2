@@ -152,3 +152,7 @@
   .aw__seal { left: auto; right: -0.4rem; bottom: -1.4rem; }
   .aw__clip { width: calc(50% - 0.6rem); }
 }
+
+/* Awards page: the same section, full width under the header */
+.aw-page .aw { padding-top: clamp(2rem, 5vw, 3.4rem); }
+.aw-page .aw__title { font-size: inherit; }
