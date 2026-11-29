@@ -225,6 +225,7 @@
   var MEDIA = [
     { key: "invitation", kind: "static", imgs: ["assets/invitation/krl/krl-invite-1.jpg?v=1", "assets/invitation/krl/krl-invite-2.jpg?v=1", "assets/invitation/krl/krl-invite-3.jpg?v=1"] },
     { key: "siteplan", kind: "static", imgs: ["assets/renders/site-plan.jpg?v=2"] },
+    { key: "awards", kind: "static", imgs: ["assets/awards/trophy-held-up.jpg", "assets/awards/stage-trophy-cheque.jpg", "assets/awards/trophy-cheque-outside.jpg", "assets/awards/stage-green-puja.jpg", "assets/awards/team-national-library.jpg", "assets/awards/stage-clapping.jpg", "assets/awards/trophy-team.jpg", "assets/awards/stage-pandal-screen.jpg", "assets/awards/invitation.jpg"] },
     { key: "siteplan-visit", kind: "static", imgs: ["assets/renders/site-plan.jpg?v=2"] },
     { key: "puja-gallery", kind: "gallery", after: "[data-view='puja'] > .page-head",
       imgs: ["assets/renders/pandal-aerial.jpg?v=2", "assets/renders/lamp-path.jpg?v=2", "assets/renders/pandal-entrance.jpg?v=2"] },
